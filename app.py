@@ -1,6 +1,5 @@
 """
 Streamlit dashboard for the Spam Email Classifier.
-
 Run:
     streamlit run app.py
 """
